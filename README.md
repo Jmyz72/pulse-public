@@ -74,19 +74,19 @@ flutter pub get
 
 This public repo does not ship real Firebase credentials.
 
-- Replace the placeholder values in [lib/firebase_options.dart](/Users/jimmyhew/Documents/pulse-public/lib/firebase_options.dart), or regenerate the file with `flutterfire configure`
+- Replace the placeholder values in [lib/firebase_options.dart](./lib/firebase_options.dart), or regenerate the file with `flutterfire configure`
 - Add your platform service files:
   - `android/app/google-services.json`
   - `ios/Runner/GoogleService-Info.plist`
-- If you use email-link auth or deep links, update the placeholder hosts in [android/app/src/main/AndroidManifest.xml](/Users/jimmyhew/Documents/pulse-public/android/app/src/main/AndroidManifest.xml)
+- If you use email-link auth or deep links, update the placeholder hosts in [android/app/src/main/AndroidManifest.xml](./android/app/src/main/AndroidManifest.xml)
 
 ### 3. Configure external API keys
 
 This repo includes placeholder values for public release.
 
-- Update [lib/core/config/api_keys.dart](/Users/jimmyhew/Documents/pulse-public/lib/core/config/api_keys.dart) with your own keys
-- Replace the Android Maps key placeholder in [android/app/src/main/AndroidManifest.xml](/Users/jimmyhew/Documents/pulse-public/android/app/src/main/AndroidManifest.xml)
-- Review [ios/Runner/Info.plist](/Users/jimmyhew/Documents/pulse-public/ios/Runner/Info.plist) and platform identifiers if you are connecting the app to your own services
+- Update [lib/core/config/api_keys.dart](./lib/core/config/api_keys.dart) with your own keys
+- Replace the Android Maps key placeholder in [android/app/src/main/AndroidManifest.xml](./android/app/src/main/AndroidManifest.xml)
+- Review [ios/Runner/Info.plist](./ios/Runner/Info.plist) and platform identifiers if you are connecting the app to your own services
 
 ### 4. Run the app
 
@@ -94,14 +94,14 @@ This repo includes placeholder values for public release.
 flutter run
 ```
 
-The current public configuration is set up for mobile targets. Web, macOS, Windows, and Linux are not configured in [lib/firebase_options.dart](/Users/jimmyhew/Documents/pulse-public/lib/firebase_options.dart).
+The current public configuration is set up for mobile targets. Web, macOS, Windows, and Linux are not configured in [lib/firebase_options.dart](./lib/firebase_options.dart).
 
 ## Project Structure
 
-- [lib/main.dart](/Users/jimmyhew/Documents/pulse-public/lib/main.dart): app bootstrap, Firebase initialization, notification wiring
-- [lib/app.dart](/Users/jimmyhew/Documents/pulse-public/lib/app.dart): top-level app composition, routing, and BLoC providers
-- [lib/injection_container.dart](/Users/jimmyhew/Documents/pulse-public/lib/injection_container.dart): dependency registration
-- [lib/features](/Users/jimmyhew/Documents/pulse-public/lib/features): feature modules grouped by `data`, `domain`, and `presentation`
+- [lib/main.dart](./lib/main.dart): app bootstrap, Firebase initialization, notification wiring
+- [lib/app.dart](./lib/app.dart): top-level app composition, routing, and BLoC providers
+- [lib/injection_container.dart](./lib/injection_container.dart): dependency registration
+- [lib/features](./lib/features): feature modules grouped by `data`, `domain`, and `presentation`
 
 ## Testing
 
@@ -111,11 +111,11 @@ Run the test suite with:
 flutter test
 ```
 
-Testing approach and conventions are documented in [TESTING.md](/Users/jimmyhew/Documents/pulse-public/TESTING.md).
+Testing approach and conventions are documented in [TESTING.md](./TESTING.md).
 
 ## Additional Documentation
 
-- [FEATURES.md](/Users/jimmyhew/Documents/pulse-public/FEATURES.md)
-- [ARCHITECTURE.md](/Users/jimmyhew/Documents/pulse-public/ARCHITECTURE.md)
-- [TESTING.md](/Users/jimmyhew/Documents/pulse-public/TESTING.md)
+- [FEATURES.md](./FEATURES.md)
+- [ARCHITECTURE.md](./ARCHITECTURE.md)
+- [TESTING.md](./TESTING.md)
 
